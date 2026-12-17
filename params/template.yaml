@@ -1,0 +1,22 @@
+# Public example only. Replace every /path/to/... value for your project.
+input_dirs:
+  - /path/to/sequencing_delivery_1
+  # - /path/to/sequencing_delivery_2
+
+outdir: /path/to/project/results
+chemistry: v3
+kit: WT_mega
+sample_loading_table: /path/to/Parse_Sample_Loading_Table.xlsm
+
+# Reuse an existing split-pipe reference:
+build_reference: false
+genome: /path/to/splitpipe/reference
+
+# Only used when build_reference: true
+genome_name: GRCm39
+fasta: /path/to/genome.fa.gz
+genes: /path/to/genes.gtf.gz
+
+# Optional safety assertion for samples intentionally present across deliveries.
+# Leave empty for automatic detection.
+expected_topoff_ids: []
