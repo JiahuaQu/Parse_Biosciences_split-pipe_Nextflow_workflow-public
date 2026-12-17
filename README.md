@@ -254,7 +254,7 @@ If this workflow contributes to your analysis, **please cite this GitHub reposit
 
 Suggested citation before a DOI is available:
 
-> Qu, J.-H. (George). *Parse Biosciences split-pipe Nextflow workflow for HPC/LSF*, version 1.2.0. GitHub repository. https://github.com/YOUR_GITHUB_USERNAME/Parse_Biosciences_split-pipe_Nextflow_workflow-public
+> Qu, J.-H. (George). *Parse Biosciences split-pipe Nextflow workflow for HPC/LSF*, version 1.2.0. GitHub repository. https://github.com/JiahuaQu/Parse_Biosciences_split-pipe_Nextflow_workflow-public
 
 For a stable scholarly citation, create a GitHub release and archive it with Zenodo to obtain a DOI; then update `CITATION.cff` and this README with the DOI. See [docs/PUBLISHING.md](docs/PUBLISHING.md) for the publication checklist.
 
